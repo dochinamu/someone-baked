@@ -37,6 +37,10 @@
 html, body { height: 100%; }
 body { margin: 0; overflow: hidden; color: var(--ink); font-family: var(--ui); font-size: 14px; line-height: 1.5; background: radial-gradient(120% 90% at 50% 40%, #d8c3b9 0%, var(--room) 55%, #a98f86 100%); transition: background 0.9s ease; }
 body.dark { background: #1a110f; }
+.madeby { position: fixed; left: max(12px, env(safe-area-inset-left, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 10px); z-index: 2; font: 11px/1 var(--ui); color: var(--ink); text-decoration: none; padding: 5px 9px; border-radius: 999px; background: rgba(246, 240, 236, 0.72); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); opacity: 0.8; }
+body.dark .madeby { background: rgba(26, 17, 15, 0.6); }
+.madeby:hover { opacity: 0.9; }
+body.dark .madeby { color: #f3e6df; }
 body.receiving.has-player .stage { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 84px); }
 .glass { background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2); border-radius: 22px; box-shadow: 0 10px 40px rgba(40, 20, 20, 0.12); }
 
@@ -1369,5 +1373,6 @@ body.panel .stage { padding-right: 420px; }
   if (shared) openShared(shared[1]); else setMode("shop");
 })();
 </script>
+<a class="madeby" href="https://www.threads.com/@superdochii" target="_blank" rel="noopener">made by @superdochii</a>
 </body>
 </html>
